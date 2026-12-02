@@ -1,0 +1,14 @@
+# Секреты — никогда не коммитить
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Системные / редактор
+.DS_Store
+.vscode/
+.idea/

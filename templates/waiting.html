@@ -1,0 +1,14 @@
+<!--
+  Страница ожидания: показывается, если покупатель пришёл раньше вебхука WayForPay.
+  Данные для скрипта передаются через data-атрибуты (их подставляет pages.py).
+-->
+<div id="waiting"
+     data-status-url="$status_url"
+     data-timeout-text="$timeout_text">
+
+  <div class="spinner" id="spinner"></div>
+  <h1 id="title">Підтверджуємо оплату…</h1>
+  <p id="msg">Зазвичай це займає кілька секунд. Не закривайте сторінку.</p>
+  <a class="btn" id="btn" href="#" hidden>Відкрити бота</a>
+
+</div>
